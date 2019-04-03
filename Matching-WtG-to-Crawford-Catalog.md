@@ -6,4 +6,5 @@
 
 4.) I concatenated the one arcsecond match with the "unmatched" 3 arcsecond match objects.
 
-5.) This final catalog is named
+5.) This final catalog is /home/ebiermann/cat/WtG_SpecCrawNoStar_1arc_3arc_match.fits
+
