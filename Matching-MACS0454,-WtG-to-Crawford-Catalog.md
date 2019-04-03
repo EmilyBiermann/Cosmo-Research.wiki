@@ -4,7 +4,7 @@
 
 3.) I matched the one arcsecond and 3 arcsecond match catalogs to each other (using sequence number). I made a new catalog of objects that appeared in the 3 arcsecond match but not in the 1 arcsecond match. 
 
-4.) I concatenated the one arcsecond match with the "unmatched" 3 arcsecond match objects.
+4.) I concatenated the one arcsecond match with the "unmatched" 3 arcsecond match objects. Results in 99% match.
 
 5.) This final catalog is /home/ebiermann/cat/WtG_SpecCrawNoStar_1arc_3arc_match.fits
 
