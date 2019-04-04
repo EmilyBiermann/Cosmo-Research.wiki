@@ -15,3 +15,14 @@ stdev = 0.029
 Cluster Redshift (by eye): 0.524 <= z <= 0.552  
 
 ![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/SpecZhist_MACS0454_13match_clippedOnCluster.png)
+
+Color Mag Plot:  
+B mag key: MAG_APER1_SUBARU-10_2-1-W-J-B (529)  
+V mag key: MAG_APER1_SUBARU-10_2-1-W-J-V (557)  
+I mag key: MAG_ISO-SUBARU-10_2-1-W-S-I+ (617)
+
+Unzoomed plot:  
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/BVvsI_MACS0454_13match.png)
+
+Zoomed plot:  
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/BVvsI_zoom_MACS0454_13match.png)
