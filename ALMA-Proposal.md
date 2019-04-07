@@ -62,7 +62,9 @@ Unzoomed plot:
 Zoomed plot:  
 ![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/MACS0454-03_typed/BVvsI_zoom_MACS0454-type-000cut_13match.png)
 
-Selected Galaxies (star forming region):  
+## Region of Interest
+
+**Selected Galaxies (star forming region):**  
 ![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/MACS0454-03_typed/BVvsI_selection.png)
 
 **Selection Catalogs:**  
@@ -71,7 +73,9 @@ WtG = Weighing the Giants
 Crawford = catalog used to obtain specZs. Key descriptions [here](https://www.salt.ac.za/~crawford/wltv/catalogs/format.master)
 
 WtGMACS0454cut-SpecCraw_Selection.fits  
---> All columns from WtG and Crawford. WtG column are first, Crawford starts at column 717 (ID)  
+--> All columns from WtG and Crawford. WtG column are first, Crawford starts at column 717 (ID) 
+
+***
 
 WtG-Craw_Selection_requestedColumns.fits  
 --> Requested (RA, DEC, Magnitudes, Redshift) from both WtG and Crawford. Crawford starts at column 113 (ID)  
@@ -84,5 +88,5 @@ MAG/MAGERR (4-112) Magnitudes and Errors
 Crawford:  
 ID (113) ID in WIYN catalog  
 SURVEY (114) object name  
-* (117-188) Magnitudes, see [Crawford Keys](https://www.salt.ac.za/~crawford/wltv/catalogs/format.master)  
+see catalog (117-188) Magnitudes, see [Crawford Keys](https://www.salt.ac.za/~crawford/wltv/catalogs/format.master)  
 Z (189) Spectroscopic Redshift  
