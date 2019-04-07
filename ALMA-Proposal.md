@@ -1,7 +1,8 @@
 ## MACS0454-03.W-C-RC.cat  
 
 Matched with Crawford (spec only, no stars),  
-match catalog = WtG_SpecCrawNoStar_1arc_3arc_match.fits
+match catalog = WtG_SpecCrawNoStar_1arc_3arc_match.fits  
+
 
 Histogram of spectroscopic redshift:  
 mean = 0.51  
@@ -35,6 +36,7 @@ questionmag == 0
 
 Matched with Crawford (spec only, no stars),  
 **match catalog** = /home/ebiermann/cat/MACS0454-3_typed/WtGMACS0454-03typed-000cut_SpecCrawNoStar_13match.fits  
+**89% Match**
 
 Histogram of spectroscopic redshift:  
 mean = 0.54  
