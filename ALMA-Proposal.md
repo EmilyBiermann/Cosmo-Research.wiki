@@ -69,15 +69,19 @@ Zoomed plot:
 
 **Selection Catalogs:**  
 
-WtG = Weighing the Giants  
+WtG = Weighing the Giants (MACS0454-03_typed.cat)  
 Crawford = catalog used to obtain specZs, https://www.salt.ac.za/~crawford/wltv/catalogs/
 
+***
+
 WtGMACS0454cut-SpecCraw_Selection.fits  
+
 --> All columns from WtG and Crawford. WtG column are first, Crawford starts at column 717 (ID) 
 
 ***
 
 WtG-Craw_Selection_requestedColumns.fits  
+
 --> Requested (RA, DEC, Magnitudes, Redshift) from both WtG and Crawford. Crawford starts at column 113 (ID)  
 
 _Description of Columns (key name, column number, description):_  
