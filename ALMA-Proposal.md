@@ -1,4 +1,4 @@
-**MACS0454-03.W-C-RC.cat**
+## MACS0454-03.W-C-RC.cat  
 
 Matched with Crawford (spec only, no stars), \n
 match catalog = WtG_SpecCrawNoStar_1arc_3arc_match.fits
@@ -9,6 +9,39 @@ stdev = 0.28
 
 ![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/SpecZhist_MACS0454_13match.png)
 
+Clipped Histogram, 0.48 < z < 0.62  
+mean = 0.54  
+stdev = 0.029  
+Cluster Redshift (by eye): 0.524 <= z <= 0.552  
+
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/SpecZhist_MACS0454_13match_clippedOnCluster.png)
+
+Color Mag Plot:  
+B mag key: MAG_APER1_SUBARU-10_2-1-W-J-B (529)  
+V mag key: MAG_APER1_SUBARU-10_2-1-W-J-V (557)  
+I mag key: MAG_ISO-SUBARU-10_2-1-W-S-I+ (617)
+
+Unzoomed plot:  
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/BVvsI_MACS0454_13match.png)
+
+Zoomed plot:  
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/BVvsI_zoom_MACS0454_13match.png)
+
+## MACS0454-03_typed.cat  
+Used subset of this cat:  
+sat_type ==0  
+star_type == 0  
+questionmag == 0  
+
+Matched with Crawford (spec only, no stars),  
+**match catalog** = /home/ebiermann/cat/MACS0454-3_typed/WtGMACS0454-03typed-000cut_SpecCrawNoStar_13match.fits  
+
+Histogram of spectroscopic redshift:  
+mean = 0.54  
+stdev = 0.27  
+
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/MACS0454-03_typed/SpecZhist_MACS0454-type-000cut_13match.png)  
+-
 Clipped Histogram, 0.48 < z < 0.62  
 mean = 0.54  
 stdev = 0.029  
