@@ -36,7 +36,7 @@ questionmag == 0
 
 Matched with Crawford (spec only, no stars),  
 **match catalog** = /home/ebiermann/cat/MACS0454-3_typed/WtGMACS0454-03typed-000cut_SpecCrawNoStar_13match.fits  
-**89% Match**
+**89% Match**  
 
 Histogram of spectroscopic redshift:  
 mean = 0.54  
