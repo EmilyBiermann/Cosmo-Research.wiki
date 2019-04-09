@@ -8,14 +8,14 @@ Histogram of spectroscopic redshift:
 mean = 0.51  
 stdev = 0.28  
 
-![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/SpecZhist_MACS0454_13match.png)
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/ALMA/SpecZhist_MACS0454_13match.png)
 
 Clipped Histogram, 0.48 < z < 0.62  
 mean = 0.54  
 stdev = 0.029  
 Cluster Redshift (by eye): 0.524 <= z <= 0.552  
 
-![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/SpecZhist_MACS0454_13match_clippedOnCluster.png)
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/ALMA/SpecZhist_MACS0454_13match_clippedOnCluster.png)
 
 Color Mag Plot:  
 B mag key: MAG_APER1_SUBARU-10_2-1-W-J-B (529)  
@@ -23,10 +23,10 @@ V mag key: MAG_APER1_SUBARU-10_2-1-W-J-V (557)
 I mag key: MAG_ISO-SUBARU-10_2-1-W-S-I+ (617)
 
 Unzoomed plot:  
-![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/BVvsI_MACS0454_13match.png)
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/ALMA/BVvsI_MACS0454_13match.png)
 
 Zoomed plot:  
-![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/BVvsI_zoom_MACS0454_13match.png)
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/ALMA/BVvsI_zoom_MACS0454_13match.png)
 
 ## MACS0454-03_typed.cat  
 Used subset of this cat:  
@@ -42,14 +42,14 @@ Histogram of spectroscopic redshift:
 mean = 0.54  
 stdev = 0.27  
 
-![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/MACS0454-03_typed/SpecZhist_MACS0454-type-000cut_13match.png)  
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/ALMA/MACS0454-03_typed/SpecZhist_MACS0454-type-000cut_13match.png)  
 
 Clipped Histogram, 0.48 < z < 0.62  
 mean = 0.54  
 stdev = 0.029  
 Cluster Redshift (by eye): 0.525 <= z <= 0.553  
 
-![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/MACS0454-03_typed/SpecZhist_MACS0454-type-000cut_13match_clippedOnCluster.png)
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/ALMA/MACS0454-03_typed/SpecZhist_MACS0454-type-000cut_13match_clippedOnCluster.png)
 
 Color Mag Plot:  
 B mag key: MAG_APER1_SUBARU-conv-W-J-B (604)  
@@ -57,15 +57,15 @@ V mag key: MAG_APER1_SUBARU-conv-W-J-V (624)
 I mag key: MAG_ISO-SUBARU-conv-W-S-I+ (676)
 
 Unzoomed plot:  
-![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/MACS0454-03_typed/BVvsI_MACS0454-type-000cut_13match.png)
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/ALMA/MACS0454-03_typed/BVvsI_MACS0454-type-000cut_13match.png)
 
 Zoomed plot:  
-![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/MACS0454-03_typed/BVvsI_zoom_MACS0454-type-000cut_13match.png)
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/ALMA/MACS0454-03_typed/BVvsI_zoom_MACS0454-type-000cut_13match.png)
 
 ## Region of Interest
 
 **Selected Galaxies (star forming region):**  
-![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/MACS0454-03_typed/BVvsI_selection.png)
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/ALMA/MACS0454-03_typed/BVvsI_selection.png)
 
 **Selection Catalogs:**  
 
