@@ -1,10 +1,9 @@
-### Final catalog: "match5b"  
 Jump to...   
 [MACS0329](https://github.com/EmilyBiermann/Cosmo-Research/wiki/VIMOS-Matching#macs0329)  
 [MACS1347](https://github.com/EmilyBiermann/Cosmo-Research/wiki/VIMOS-Matching#macs1347)  
 [MACS2211](https://github.com/EmilyBiermann/Cosmo-Research/wiki/VIMOS-Matching#macs2211)  
 
-### Columns:  
+### Columns in match5b:  
 **Lensing catalog:**  
 SeqNr_1_1  
 Alpha  
