@@ -1,46 +1,46 @@
-Final catalog: "match5b" 
-Columns: 
-Lensing catalog: SeqNr_1_1 
-                 Alpha 
-                 Delta 
-                 magnitude (aper1) 
-                 magnitude error 
-Galaxy catalog:  SeqNr_2 
-                 Alpha 
-                 Delta 
-                 magnitude (aper1) 
-                 magnitude error 
-VIMOS catalog:   z_found 
-                 z_err 
-                 class_found 
-Lensing BPZ:     BPZ_Z_B 
-                 BPZ_Z_min 
-                 BPZ_Z_max 
-                 chi2 
-lensing pdz:     pdz 
+Final catalog: "match5b"  
+Columns:  
+Lensing catalog: SeqNr_1_1  
+                 Alpha  
+                 Delta  
+                 magnitude (aper1)  
+                 magnitude error  
+Galaxy catalog:  SeqNr_2  
+                 Alpha  
+                 Delta  
+                 magnitude (aper1)  
+                 magnitude error  
+VIMOS catalog:   z_found  
+                 z_err  
+                 class_found  
+Lensing BPZ:     BPZ_Z_B  
+                 BPZ_Z_min  
+                 BPZ_Z_max  
+                 chi2  
+lensing pdz:     pdz  
 
-note: galaxy catalog has same SeqNr as VIMOS SLIT_ID 
+note: galaxy catalog has same SeqNr as VIMOS SLIT_ID  
 
-# MACS0329 
+# MACS0329  
 
-Catalog: MACS0329_match5b.fits 
-Located in /home/ebiermann/cat/VIMOS/ 
+Catalog: MACS0329_match5b.fits  
+Located in /home/ebiermann/cat/VIMOS/  
 
-## PhotoZ vs SpecZ 
+## PhotoZ vs SpecZ  
 
-Notes: 
-STATISTICS 
+Notes:  
+STATISTICS   
 
-Number of data points = 209 
+Number of data points = 209  
 
-Unclipped 
-mean = -0.04 
-stdev = 0.4 
+Unclipped  
+mean = -0.04  
+stdev = 0.4  
 
-1+z Corrected, DeltaZ > 0.1 
-mean = 0.0085 
-stdev = 0.03 
-fraction cut = 0.14 
+1+z Corrected, DeltaZ > 0.1  
+mean = 0.0085  
+stdev = 0.03  
+fraction cut = 0.14  
 
 ![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS0329/specPhoto_scatter_MACS0329.png)
 
@@ -48,9 +48,9 @@ fraction cut = 0.14
 
 ![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS0329/SpecPhoto_zCorrected_MACS0329.png)
 
-## QQ Plot 
+## QQ Plot  
 
-Catastrophic Failures: 24 
-Fraction of Cat. Fail: 0.12 
+Catastrophic Failures: 24  
+Fraction of Cat. Fail: 0.12  
 
 ![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS0329/QQplot_MACS0329.png)
