@@ -1,23 +1,28 @@
-Final catalog: "match5b"  
-Columns:  
-Lensing catalog: SeqNr_1_1  
-                 Alpha  
-                 Delta  
-                 magnitude (aper1)  
-                 magnitude error  
-Galaxy catalog:  SeqNr_2  
-                 Alpha  
-                 Delta  
-                 magnitude (aper1)  
-                 magnitude error  
-VIMOS catalog:   z_found  
-                 z_err  
-                 class_found  
-Lensing BPZ:     BPZ_Z_B  
-                 BPZ_Z_min  
-                 BPZ_Z_max  
-                 chi2  
-lensing pdz:     pdz  
+### Final catalog: "match5b"  
+### Columns:  
+**Lensing catalog:**  
+SeqNr_1_1  
+Alpha  
+Delta  
+magnitude (aper1)  
+magnitude error  
+**Galaxy catalog:**  
+SeqNr_2  
+Alpha  
+Delta  
+magnitude (aper1)  
+magnitude error  
+**VIMOS catalog:**   
+z_found  
+z_err  
+class_found  
+**Lensing BPZ:**  
+BPZ_Z_B  
+BPZ_Z_min  
+BPZ_Z_max  
+chi2  
+lensing pdz:     
+pdz  
 
 note: galaxy catalog has same SeqNr as VIMOS SLIT_ID  
 
