@@ -21,7 +21,7 @@ BPZ_Z_B
 BPZ_Z_min  
 BPZ_Z_max  
 chi2  
-lensing pdz:     
+**lensing pdz:**     
 pdz  
 
 note: galaxy catalog has same SeqNr as VIMOS SLIT_ID  
@@ -59,3 +59,37 @@ Catastrophic Failures: 24
 Fraction of Cat. Fail: 0.12  
 
 ![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS0329/QQplot_MACS0329.png)
+
+# MACS1347  
+
+Catalog: MACS0329_match5b.fits  
+Located in /home/ebiermann/cat/VIMOS/  
+
+## PhotoZ vs SpecZ  
+
+Notes: 
+STATISTICS  
+
+Number of data points = 198  
+
+Unclipped  
+mean = -0.05  
+stdev = 0.4  
+
+1+z Corrected, DeltaZ > 0.1  
+mean = 0.0013  
+stdev = 0.03  
+fraction cut = 0.10  
+
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS1347/specPhoto_scatter_MACS1347.png)
+
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS1347/SpecPhoto_noclip_MACS1347.png)
+
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS1347/SpecPhoto_zCorrected_MACS1347.png)
+
+## QQ Plot  
+
+Catastrophic Failures: 24  
+Fraction of Cat. Fail: 0.12  
+
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS1347/QQplot_MACS1347.png)
