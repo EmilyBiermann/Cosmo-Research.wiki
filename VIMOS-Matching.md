@@ -3,7 +3,7 @@ Jump to...
 [MACS1347](https://github.com/EmilyBiermann/Cosmo-Research/wiki/VIMOS-Matching#macs1347)  
 [MACS2211](https://github.com/EmilyBiermann/Cosmo-Research/wiki/VIMOS-Matching#macs2211)  
 
-### Columns in match5b:  
+# Columns in match5b:  
 **Lensing catalog:**  
 SeqNr_1_1  
 Alpha  
