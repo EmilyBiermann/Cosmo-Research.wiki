@@ -110,7 +110,7 @@ Number of data points = 106
 mean = 0.012  
 stdev = 0.41    
 
-**1+z Corrected, DeltaZ > 0.1** 
+**1+z Corrected, DeltaZ > 0.1**  
 mean = -0.0005  
 stdev = 0.03  
 fraction cut = 0.16  
