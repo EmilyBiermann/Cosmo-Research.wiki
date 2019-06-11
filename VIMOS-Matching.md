@@ -28,7 +28,7 @@ chi2
 **lensing pdz:**     
 pdz  
 
-note: galaxy catalog has same SeqNr as VIMOS SLIT_ID  
+_note: galaxy catalog has same SeqNr as VIMOS SLIT_ID_  
 
 # MACS0329  
 
