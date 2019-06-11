@@ -6,14 +6,14 @@ Jump to...
 # Columns in match5b:  
 **Lensing catalog:**  
 SeqNr_1_1  
-Alpha  
-Delta  
+Alpha_J2000_1  
+Delta_J2000_1  
 magnitude (aper1)  
 magnitude error  
 **Galaxy catalog:**  
 SeqNr_2  
-Alpha  
-Delta  
+Alpha_J2000_2  
+Delta_J2000_2  
 magnitude (aper1)  
 magnitude error  
 **VIMOS catalog:**   
@@ -22,9 +22,9 @@ z_err
 class_found  
 **Lensing BPZ:**  
 BPZ_Z_B  
-BPZ_Z_min  
-BPZ_Z_max  
-chi2  
+BPZ_Z_B_min  
+BPZ_Z_B_max  
+BPZ_CHI-SQUARED  
 **lensing pdz:**     
 pdz  
 
