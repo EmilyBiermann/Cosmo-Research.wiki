@@ -67,7 +67,7 @@ Located in /home/ebiermann/cat/VIMOS/
 
 ## PhotoZ vs SpecZ  
 
-Notes: 
+Notes:  
 STATISTICS  
 
 Number of data points = 198  
