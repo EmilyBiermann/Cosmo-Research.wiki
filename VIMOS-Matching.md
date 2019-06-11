@@ -38,11 +38,11 @@ STATISTICS
 
 Number of data points = 209  
 
-Unclipped  
+**Unclipped**  
 mean = -0.04  
 stdev = 0.4  
 
-1+z Corrected, DeltaZ > 0.1  
+**1+z Corrected, DeltaZ > 0.1**  
 mean = 0.0085  
 stdev = 0.03  
 fraction cut = 0.14  
@@ -62,7 +62,7 @@ Fraction of Cat. Fail: 0.12
 
 # MACS1347  
 
-Catalog: MACS0329_match5b.fits  
+Catalog: MACS1347_match5b.fits  
 Located in /home/ebiermann/cat/VIMOS/  
 
 ## PhotoZ vs SpecZ  
@@ -72,11 +72,11 @@ STATISTICS
 
 Number of data points = 198  
 
-Unclipped  
+**Unclipped**  
 mean = -0.05  
 stdev = 0.4  
 
-1+z Corrected, DeltaZ > 0.1  
+**1+z Corrected, DeltaZ > 0.1**  
 mean = 0.0013  
 stdev = 0.03  
 fraction cut = 0.10  
@@ -93,3 +93,37 @@ Catastrophic Failures: 24
 Fraction of Cat. Fail: 0.12  
 
 ![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS1347/QQplot_MACS1347.png)
+
+# MACS2211  
+
+Catalog: MACS2211_match5b.fits  
+Located in /home/ebiermann/cat/VIMOS/  
+
+## PhotoZ vs SpecZ  
+
+Notes:  
+STATISTICS  
+
+Number of data points = 106  
+
+**Unclipped**  
+mean = 0.012  
+stdev = 0.41    
+
+**1+z Corrected, DeltaZ > 0.1** 
+mean = -0.0005  
+stdev = 0.03  
+fraction cut = 0.16  
+
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS2211/specPhoto_scatter_MACS2211.png)
+
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS2211/SpecPhoto_noclip_MACS2211.png)
+
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS2211/SpecPhoto_zCorrected_MACS2211.png)
+
+## QQ Plot  
+
+Catastrophic Failures: 16  
+Fraction of Cat. Fail: 0.15   
+
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS2211/QQplot_MACS2211.png)
