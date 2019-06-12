@@ -1,3 +1,7 @@
+Jump to...  
+[MACS0329](https://github.com/EmilyBiermann/Cosmo-Research/wiki/VIMOS-Scatter-Outliers#macs0329)
+[MACS1347](https://github.com/EmilyBiermann/Cosmo-Research/wiki/VIMOS-Scatter-Outliers#macs1347)
+
 # MACS0329  
 
 ![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS0329/SpecPhoto_scatter_MACS0329.png)  
