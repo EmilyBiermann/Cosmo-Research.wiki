@@ -62,7 +62,7 @@ mean = 0.0085
 stdev = 0.03  
 fraction cut = 0.14  
 
-![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS0329/specPhoto_scatter_MACS0329.png)
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS0329/SpecPhoto_scatter_MACS0329.png)
 
 ![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS0329/SpecPhoto_noclip_MACS0329.png)
 
@@ -96,7 +96,7 @@ mean = 0.0013
 stdev = 0.03  
 fraction cut = 0.10  
 
-![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS1347/specPhoto_scatter_MACS1347.png)
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS1347/SpecPhoto_scatter_MACS1347.png)
 
 ![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS1347/SpecPhoto_noclip_MACS1347.png)
 
@@ -130,7 +130,7 @@ mean = -0.0005
 stdev = 0.03  
 fraction cut = 0.16  
 
-![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS2211/specPhoto_scatter_MACS2211.png)
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS2211/SpecPhoto_scatter_MACS2211.png)
 
 ![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS2211/SpecPhoto_noclip_MACS2211.png)
 
