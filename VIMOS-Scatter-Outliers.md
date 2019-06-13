@@ -2,6 +2,7 @@ Jump to...
 
 [MACS0329](https://github.com/EmilyBiermann/Cosmo-Research/wiki/VIMOS-Scatter-Outliers#macs0329)  
 [MACS1347](https://github.com/EmilyBiermann/Cosmo-Research/wiki/VIMOS-Scatter-Outliers#macs1347)  
+[MACS2211](https://github.com/EmilyBiermann/Cosmo-Research/wiki/VIMOS-Scatter-Outliers#macs2211)
 
 # MACS0329  
 
@@ -45,7 +46,7 @@ Jump to...
 
 # MACS2211 
 
-![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS2211/SpecPhoto_scatter_MACS0329.png) 
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS2211/SpecPhoto_scatter_MACS2211.png) 
 
 ![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS2211/pzPlot/SpecOutlier/pzPlot_11119_MACS2211-Galaxy.png)   
 
