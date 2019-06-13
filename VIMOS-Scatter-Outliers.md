@@ -42,3 +42,21 @@ Jump to...
 ![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS1347/pzPlot/SpecOutlier/pzPlot_32464_MACS1347-Galaxy.png)  
 
 ![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS1347/pzPlot/SpecOutlier/pzPlot_45558_MACS1347-Galaxy.png)  
+
+# MACS2211 
+
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS2211/SpecPhoto_scatter_MACS0329.png) 
+
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS2211/pzPlot/SpecOutlier/pzPlot_11119_MACS2211-Galaxy.png)   
+
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS2211/pzPlot/SpecOutlier/pzPlot_17014_MACS2211-Galaxy.png)   
+
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS2211/pzPlot/SpecOutlier/pzPlot_19661_MACS2211-Galaxy.png)   
+
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS2211/pzPlot/SpecOutlier/pzPlot_30519_MACS2211-Galaxy.png)   
+
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS2211/pzPlot/SpecOutlier/pzPlot_31699_MACS2211-Galaxy.png)   
+
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS2211/pzPlot/SpecOutlier/pzPlot_34856_MACS2211-Galaxy.png)   
+
+![](https://github.com/EmilyBiermann/Cosmo-Research/blob/master/figures/VIMOS/MACS2211/pzPlot/SpecOutlier/pzPlot_35932_MACS2211-Galaxy.png)   
